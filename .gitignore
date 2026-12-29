@@ -50,3 +50,5 @@ Thumbs.db
 # Editor/IDE local files
 .idea/
 .vscode/
+training/.packages/
+/training/.packages/joblib

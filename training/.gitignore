@@ -1,0 +1,16 @@
+# Datasets
+manual_dataset/
+data/
+*.csv
+*.parquet
+
+# Trained models
+*.joblib
+router.json
+
+# Experiment outputs
+errors.jsonl
+
+# Dependencies
+.packages/
+__pycache__/

@@ -24,5 +24,8 @@ export const api = {
 
 export function executionSocket(runId: string): WebSocket {
   const base = process.env.NEXT_PUBLIC_WS_BASE_URL ?? "ws://localhost:8000";
-  return new WebSocket(`${base}/ws/executions/${encodeURIComponent(runId)}`);
+  const url = new URL(`${base}/ws/executions/${encodeURIComponent(runId)}`, window.location.href);
+  if (url.protocol === "http:") url.protocol = "ws:";
+  if (url.protocol === "https:") url.protocol = "wss:";
+  return new WebSocket(url);
 }

@@ -1,0 +1,20 @@
+[project]
+name = "agentmesh-engine"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "langgraph>=0.2,<1",
+  "langchain>=0.3,<1",
+  "langchain-ollama>=0.2,<1",
+  "langchain-huggingface>=0.1,<2",
+  "sentence-transformers>=3,<6",
+  "qdrant-client>=1.12,<2",
+  "celery>=5.4,<6",
+  "redis>=5,<7",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
